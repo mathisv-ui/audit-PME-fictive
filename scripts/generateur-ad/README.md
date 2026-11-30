@@ -24,8 +24,8 @@ config/scenario_corvelle.json ──► generer_scenario.py ──► sortie/sce
 ## Installation
 
 ```powershell
-git clone https://github.com/math1-vx/generateur-ad.git
-cd generateur-ad
+git clone https://github.com/mathisv-ui/audit-PME-fictive.git
+cd audit-PME-fictive/scripts/generateur-ad
 python -m unittest discover -s tests     # 12 tests, aucune dépendance à installer
 ```
 
