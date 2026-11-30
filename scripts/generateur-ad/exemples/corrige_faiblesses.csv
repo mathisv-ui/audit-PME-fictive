@@ -1,0 +1,67 @@
+﻿code;intitule;objet;type_objet;origine;gravite_indicative
+D01;Politique de mot de passe par défaut : 7 caractères minimum, aucun verrouillage de compte;Default Domain Policy;configuration;configuration par défaut (à vérifier);Élevée
+D02;Tout utilisateur authentifié peut joindre jusqu'à 10 machines au domaine (ms-DS-MachineAccountQuota);Domaine;configuration;configuration par défaut (à vérifier);Moyenne
+D03;Pas de LAPS : mot de passe administrateur local identique et jamais changé;Postes et serveurs;configuration;configuration par défaut (à vérifier);Élevée
+D04;Compte « Administrateur » intégré utilisé pour l'administration courante;Administrateur;configuration;configuration par défaut (à vérifier);Moyenne
+D05;Réseau plat : postes, serveurs et contrôleur de domaine dans le même sous-réseau;10.10.10.0/24;configuration;configuration par défaut (à vérifier);Moyenne
+D06;Postes laissés dans le conteneur par défaut « Computers »;PC-001;configuration;configuration par défaut (à vérifier);Faible
+F01;Compte nominatif du quotidien membre de « Admins du domaine »;julie.morel;utilisateur;script;Élevée
+F01;Compte nominatif du quotidien membre de « Admins du domaine »;laurent.henry;utilisateur;script;Élevée
+F01;Compte nominatif du quotidien membre de « Admins du domaine »;lucas.clement;utilisateur;script;Élevée
+F02;Mot de passe qui n'expire jamais;accueil;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;atelier;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;celine.morel;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;lucas.clement;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;nicolas.mercier;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;olivier.garcia;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;presta.infogerance;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;romain.david;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;romain.laurent;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;sebastien.lambert;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;sophie.lambert;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;stagiaire;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;svc_intranet;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;svc_sauvegarde;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;svc_scan;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;svc_sql;utilisateur;script;Moyenne
+F02;Mot de passe qui n'expire jamais;theo.faure;utilisateur;script;Moyenne
+F03;Compte de service membre de « Admins du domaine »;svc_sauvegarde;utilisateur;script;Élevée
+F04;Compte de service avec SPN et mot de passe faible (exposé au Kerberoasting);svc_intranet;utilisateur;script;Élevée
+F04;Compte de service avec SPN et mot de passe faible (exposé au Kerberoasting);svc_sql;utilisateur;script;Élevée
+F05;Pré-authentification Kerberos désactivée (exposé à l'AS-REP roasting);antoine.henry;utilisateur;script;Élevée
+F06;Mot de passe non requis (indicateur PASSWD_NOTREQD);jerome.richard;utilisateur;script;Moyenne
+F06;Mot de passe non requis (indicateur PASSWD_NOTREQD);julie.morel;utilisateur;script;Moyenne
+F07;Mot de passe en clair dans l'attribut description;antoine.henry;utilisateur;script;Élevée
+F07;Mot de passe en clair dans l'attribut description;svc_scan;utilisateur;script;Élevée
+F08;Ancien salarié dont le compte est toujours actif;jerome.girard;utilisateur;script;Moyenne
+F08;Ancien salarié dont le compte est toujours actif;julie.faure;utilisateur;script;Moyenne
+F08;Ancien salarié dont le compte est toujours actif;lucas.gauthier;utilisateur;script;Moyenne
+F08;Ancien salarié dont le compte est toujours actif;pauline.roussel;utilisateur;script;Moyenne
+F08;Ancien salarié dont le compte est toujours actif;stephane.andre;utilisateur;script;Moyenne
+F09;Compte générique partagé entre plusieurs personnes;accueil;utilisateur;script;Moyenne
+F09;Compte générique partagé entre plusieurs personnes;atelier;utilisateur;script;Moyenne
+F09;Compte générique partagé entre plusieurs personnes;stagiaire;utilisateur;script;Moyenne
+F10;Compte laissé dans le conteneur par défaut « Users » (hors OU, hors GPO ciblées);karim.robin;utilisateur;script;Faible
+F10;Compte laissé dans le conteneur par défaut « Users » (hors OU, hors GPO ciblées);nathalie.garnier;utilisateur;script;Faible
+F10;Compte laissé dans le conteneur par défaut « Users » (hors OU, hors GPO ciblées);romain.david;utilisateur;script;Faible
+F11;Groupe de support membre de « Opérateurs de compte »;GG_Support_IT;groupe;script;Élevée
+F12;Prestataire externe resté membre de « Admins du domaine »;presta.infogerance;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;accueil;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;alexandre.richard;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;anne-laure.faure;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;antoine.henry;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;atelier;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;julien.chevalier;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;laurent.henry;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;nathalie.garnier;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;olivier.garcia;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;romain.martin;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;romain.roussel;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;sebastien.lambert;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;sebastien.nguyen;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;stagiaire;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;stephane.nicolas;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;svc_intranet;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;svc_sauvegarde;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;svc_scan;utilisateur;script;Élevée
+F13;Mot de passe faible construit sur un motif prévisible;svc_sql;utilisateur;script;Élevée

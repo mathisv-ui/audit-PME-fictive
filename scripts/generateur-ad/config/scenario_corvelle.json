@@ -1,0 +1,67 @@
+{
+  "entreprise": "Corvelle",
+  "raison_sociale": "Corvelle SAS (entreprise fictive : fabrication de luminaires, 60 salariés)",
+  "domaine_dns": "corvelle.internal",
+  "graine": 2026,
+
+  "services": [
+    {"ou": "Direction", "libelle": "Direction", "effectif": 3,
+     "responsable": "Directeur général",
+     "fonctions": ["Directrice administrative et financière", "Assistanat de direction"]},
+    {"ou": "Comptabilite", "libelle": "Comptabilité", "effectif": 5,
+     "responsable": "Responsable comptable",
+     "fonctions": ["Comptable", "Comptable fournisseurs", "Gestionnaire paie"]},
+    {"ou": "RH", "libelle": "Ressources humaines", "effectif": 3,
+     "responsable": "Responsable RH",
+     "fonctions": ["Chargé de recrutement", "Gestionnaire RH"]},
+    {"ou": "Commercial", "libelle": "Commercial", "effectif": 10,
+     "responsable": "Directeur commercial",
+     "fonctions": ["Chargé d'affaires", "Assistant commercial", "Technico-commercial"]},
+    {"ou": "Production", "libelle": "Production", "effectif": 26,
+     "responsable": "Responsable de production",
+     "fonctions": ["Opérateur de production", "Chef d'équipe", "Technicien de maintenance", "Régleur"]},
+    {"ou": "Logistique", "libelle": "Logistique", "effectif": 9,
+     "responsable": "Responsable logistique",
+     "fonctions": ["Préparateur de commandes", "Cariste", "Gestionnaire des stocks"]},
+    {"ou": "Informatique", "libelle": "Informatique", "effectif": 2,
+     "responsable": "Responsable informatique",
+     "fonctions": ["Technicien support"]},
+    {"ou": "Qualite", "libelle": "Qualité", "effectif": 2,
+     "responsable": "Responsable qualité",
+     "fonctions": ["Technicien qualité"]}
+  ],
+
+  "comptes_partages": [
+    {"login": "accueil", "description": "Poste d'accueil - compte partagé"},
+    {"login": "atelier", "description": "PC de l'atelier - compte partagé par l'équipe de production"},
+    {"login": "stagiaire", "description": "Compte des stagiaires - réutilisé chaque année"}
+  ],
+
+  "comptes_service": [
+    {"login": "svc_sauvegarde", "description": "Compte du logiciel de sauvegarde",
+     "groupes_privilegies": ["ADMINS_DU_DOMAINE"], "spn": []},
+    {"login": "svc_sql", "description": "Compte du service SQL Server de l'ERP",
+     "groupes_privilegies": [], "spn": ["MSSQLSvc/srv-sql01.{domaine}:1433"]},
+    {"login": "svc_intranet", "description": "Pool applicatif de l'intranet",
+     "groupes_privilegies": [], "spn": ["HTTP/intranet.{domaine}"]},
+    {"login": "svc_scan", "description": "Copieur : numérisation vers dossier partagé - mdp : {MDP}",
+     "groupes_privilegies": [], "spn": []}
+  ],
+
+  "prestataire": {"login": "presta.infogerance",
+                  "description": "Prestataire infogérance - contrat terminé le 30/06/2025"},
+
+  "faiblesses": {
+    "F01_admins_domaine_services_entiers": ["Informatique"],
+    "F01_admins_domaine_responsables": ["Direction"],
+    "F02_taux_mdp_sans_expiration": 0.15,
+    "F05_nb_sans_preauth_kerberos": 1,
+    "F06_nb_mdp_non_requis": 2,
+    "F07_nb_mdp_dans_description": 1,
+    "F08_nb_anciens_salaries_actifs": 5,
+    "F10_nb_comptes_hors_ou": 3,
+    "F11_support_operateurs_de_compte": true,
+    "F12_prestataire_admin_domaine": true,
+    "F13_taux_mdp_faibles": 0.20
+  }
+}

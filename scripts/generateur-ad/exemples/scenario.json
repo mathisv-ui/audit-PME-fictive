@@ -1,0 +1,2154 @@
+{
+  "generateur": "generer_scenario.py 0.1.0",
+  "avertissement": "Données fictives pour un lab isolé. Ce fichier ne contient aucun mot de passe.",
+  "graine": 2026,
+  "entreprise": "Corvelle",
+  "domaine_dns": "corvelle.internal",
+  "ous": [
+    [
+      "Corvelle"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs"
+    ],
+    [
+      "Corvelle",
+      "Groupes"
+    ],
+    [
+      "Corvelle",
+      "Comptes de service"
+    ],
+    [
+      "Corvelle",
+      "Prestataires"
+    ],
+    [
+      "Corvelle",
+      "Departs"
+    ],
+    [
+      "Corvelle",
+      "Postes"
+    ],
+    [
+      "Corvelle",
+      "Serveurs"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs",
+      "Partages"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs",
+      "Direction"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs",
+      "Comptabilite"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs",
+      "RH"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs",
+      "Commercial"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs",
+      "Production"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs",
+      "Logistique"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs",
+      "Informatique"
+    ],
+    [
+      "Corvelle",
+      "Utilisateurs",
+      "Qualite"
+    ]
+  ],
+  "groupes": [
+    {
+      "nom": "GG_Direction",
+      "ou": [
+        "Corvelle",
+        "Groupes"
+      ],
+      "description": "Salariés du service Direction",
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "nom": "GG_Comptabilite",
+      "ou": [
+        "Corvelle",
+        "Groupes"
+      ],
+      "description": "Salariés du service Comptabilité",
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "nom": "GG_RH",
+      "ou": [
+        "Corvelle",
+        "Groupes"
+      ],
+      "description": "Salariés du service Ressources humaines",
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "nom": "GG_Commercial",
+      "ou": [
+        "Corvelle",
+        "Groupes"
+      ],
+      "description": "Salariés du service Commercial",
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "nom": "GG_Production",
+      "ou": [
+        "Corvelle",
+        "Groupes"
+      ],
+      "description": "Salariés du service Production",
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "nom": "GG_Logistique",
+      "ou": [
+        "Corvelle",
+        "Groupes"
+      ],
+      "description": "Salariés du service Logistique",
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "nom": "GG_Informatique",
+      "ou": [
+        "Corvelle",
+        "Groupes"
+      ],
+      "description": "Salariés du service Informatique",
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "nom": "GG_Qualite",
+      "ou": [
+        "Corvelle",
+        "Groupes"
+      ],
+      "description": "Salariés du service Qualité",
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "nom": "GG_Support_IT",
+      "ou": [
+        "Corvelle",
+        "Groupes"
+      ],
+      "description": "Support informatique : réinitialisation des mots de passe",
+      "groupes_privilegies": [
+        "OPERATEURS_DE_COMPTE"
+      ],
+      "faiblesses": [
+        "F11"
+      ]
+    }
+  ],
+  "utilisateurs": [
+    {
+      "login": "julie.morel",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Direction"
+      ],
+      "prenom": "Julie",
+      "nom": "Morel",
+      "nom_affiche": "Julie Morel",
+      "service": "Direction",
+      "fonction": "Directeur général",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": true,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Direction"
+      ],
+      "groupes_privilegies": [
+        "ADMINS_DU_DOMAINE"
+      ],
+      "faiblesses": [
+        "F01",
+        "F06"
+      ]
+    },
+    {
+      "login": "yanis.rousseau",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Direction"
+      ],
+      "prenom": "Yanis",
+      "nom": "Rousseau",
+      "nom_affiche": "Yanis Rousseau",
+      "service": "Direction",
+      "fonction": "Directrice administrative et financière",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Direction"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "nathalie.nicolas",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Direction"
+      ],
+      "prenom": "Nathalie",
+      "nom": "Nicolas",
+      "nom_affiche": "Nathalie Nicolas",
+      "service": "Direction",
+      "fonction": "Assistanat de direction",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Direction",
+        "GG_Support_IT"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "olivier.muller",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Comptabilite"
+      ],
+      "prenom": "Olivier",
+      "nom": "Muller",
+      "nom_affiche": "Olivier Muller",
+      "service": "Comptabilité",
+      "fonction": "Responsable comptable",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Comptabilite"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "karim.robin",
+      "type": "salarie",
+      "ou": null,
+      "prenom": "Karim",
+      "nom": "Robin",
+      "nom_affiche": "Karim Robin",
+      "service": "Comptabilité",
+      "fonction": "Gestionnaire paie",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Comptabilite"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F10"
+      ]
+    },
+    {
+      "login": "romain.david",
+      "type": "salarie",
+      "ou": null,
+      "prenom": "Romain",
+      "nom": "David",
+      "nom_affiche": "Romain David",
+      "service": "Comptabilité",
+      "fonction": "Comptable",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Comptabilite"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F02",
+        "F10"
+      ]
+    },
+    {
+      "login": "jerome.richard",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Comptabilite"
+      ],
+      "prenom": "Jérôme",
+      "nom": "Richard",
+      "nom_affiche": "Jérôme Richard",
+      "service": "Comptabilité",
+      "fonction": "Comptable",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": true,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Comptabilite"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F06"
+      ]
+    },
+    {
+      "login": "celine.haddad",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Comptabilite"
+      ],
+      "prenom": "Céline",
+      "nom": "Haddad",
+      "nom_affiche": "Céline Haddad",
+      "service": "Comptabilité",
+      "fonction": "Comptable",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Comptabilite"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "romain.martin",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "RH"
+      ],
+      "prenom": "Romain",
+      "nom": "Martin",
+      "nom_affiche": "Romain Martin",
+      "service": "Ressources humaines",
+      "fonction": "Responsable RH",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_RH"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F13"
+      ]
+    },
+    {
+      "login": "anne-laure.faure",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "RH"
+      ],
+      "prenom": "Anne-Laure",
+      "nom": "Faure",
+      "nom_affiche": "Anne-Laure Faure",
+      "service": "Ressources humaines",
+      "fonction": "Gestionnaire RH",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_RH"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F13"
+      ]
+    },
+    {
+      "login": "sophie.lambert",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "RH"
+      ],
+      "prenom": "Sophie",
+      "nom": "Lambert",
+      "nom_affiche": "Sophie Lambert",
+      "service": "Ressources humaines",
+      "fonction": "Gestionnaire RH",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_RH"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F02"
+      ]
+    },
+    {
+      "login": "thomas.andre",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Thomas",
+      "nom": "André",
+      "nom_affiche": "Thomas André",
+      "service": "Commercial",
+      "fonction": "Directeur commercial",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "julien.chevalier",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Julien",
+      "nom": "Chevalier",
+      "nom_affiche": "Julien Chevalier",
+      "service": "Commercial",
+      "fonction": "Technico-commercial",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F13"
+      ]
+    },
+    {
+      "login": "franck.robert",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Franck",
+      "nom": "Robert",
+      "nom_affiche": "Franck Robert",
+      "service": "Commercial",
+      "fonction": "Technico-commercial",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "hugo.richard",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Hugo",
+      "nom": "Richard",
+      "nom_affiche": "Hugo Richard",
+      "service": "Commercial",
+      "fonction": "Technico-commercial",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "baptiste.vincent",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Baptiste",
+      "nom": "Vincent",
+      "nom_affiche": "Baptiste Vincent",
+      "service": "Commercial",
+      "fonction": "Assistant commercial",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "kevin.moreau",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Kevin",
+      "nom": "Moreau",
+      "nom_affiche": "Kevin Moreau",
+      "service": "Commercial",
+      "fonction": "Technico-commercial",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "olivier.fournier",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Olivier",
+      "nom": "Fournier",
+      "nom_affiche": "Olivier Fournier",
+      "service": "Commercial",
+      "fonction": "Chargé d'affaires",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "nicolas.mercier",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Nicolas",
+      "nom": "Mercier",
+      "nom_affiche": "Nicolas Mercier",
+      "service": "Commercial",
+      "fonction": "Assistant commercial",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F02"
+      ]
+    },
+    {
+      "login": "alexandre.richard",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Alexandre",
+      "nom": "Richard",
+      "nom_affiche": "Alexandre Richard",
+      "service": "Commercial",
+      "fonction": "Assistant commercial",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F13"
+      ]
+    },
+    {
+      "login": "laurent.muller",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Commercial"
+      ],
+      "prenom": "Laurent",
+      "nom": "Muller",
+      "nom_affiche": "Laurent Muller",
+      "service": "Commercial",
+      "fonction": "Assistant commercial",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Commercial"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "julie.francois",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Julie",
+      "nom": "François",
+      "nom_affiche": "Julie François",
+      "service": "Production",
+      "fonction": "Responsable de production",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "yanis.nguyen",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Yanis",
+      "nom": "Nguyen",
+      "nom_affiche": "Yanis Nguyen",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "maxime.blanc",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Maxime",
+      "nom": "Blanc",
+      "nom_affiche": "Maxime Blanc",
+      "service": "Production",
+      "fonction": "Technicien de maintenance",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "antoine.henry",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Antoine",
+      "nom": "Henry",
+      "nom_affiche": "Antoine Henry",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "Nouvel arrivant - mot de passe provisoire : {MDP}",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": true,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F13",
+        "F05",
+        "F07"
+      ]
+    },
+    {
+      "login": "yanis.blanc",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Yanis",
+      "nom": "Blanc",
+      "nom_affiche": "Yanis Blanc",
+      "service": "Production",
+      "fonction": "Opérateur de production",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "olivier.garcia",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Olivier",
+      "nom": "Garcia",
+      "nom_affiche": "Olivier Garcia",
+      "service": "Production",
+      "fonction": "Chef d'équipe",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F02",
+        "F13"
+      ]
+    },
+    {
+      "login": "chloe.lopez",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Chloé",
+      "nom": "Lopez",
+      "nom_affiche": "Chloé Lopez",
+      "service": "Production",
+      "fonction": "Opérateur de production",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "jerome.francois",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Jérôme",
+      "nom": "François",
+      "nom_affiche": "Jérôme François",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "pauline.garnier",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Pauline",
+      "nom": "Garnier",
+      "nom_affiche": "Pauline Garnier",
+      "service": "Production",
+      "fonction": "Chef d'équipe",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "julie.morin",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Julie",
+      "nom": "Morin",
+      "nom_affiche": "Julie Morin",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "anne-laure.garnier",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Anne-Laure",
+      "nom": "Garnier",
+      "nom_affiche": "Anne-Laure Garnier",
+      "service": "Production",
+      "fonction": "Technicien de maintenance",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "sebastien.lambert",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Sébastien",
+      "nom": "Lambert",
+      "nom_affiche": "Sébastien Lambert",
+      "service": "Production",
+      "fonction": "Technicien de maintenance",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F02",
+        "F13"
+      ]
+    },
+    {
+      "login": "sebastien.nguyen",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Sébastien",
+      "nom": "Nguyen",
+      "nom_affiche": "Sébastien Nguyen",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F13"
+      ]
+    },
+    {
+      "login": "maxime.francois",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Maxime",
+      "nom": "François",
+      "nom_affiche": "Maxime François",
+      "service": "Production",
+      "fonction": "Chef d'équipe",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "celine.dasilva",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Céline",
+      "nom": "Da Silva",
+      "nom_affiche": "Céline Da Silva",
+      "service": "Production",
+      "fonction": "Technicien de maintenance",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "camille.dubois",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Camille",
+      "nom": "Dubois",
+      "nom_affiche": "Camille Dubois",
+      "service": "Production",
+      "fonction": "Chef d'équipe",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "stephane.nicolas",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Stéphane",
+      "nom": "Nicolas",
+      "nom_affiche": "Stéphane Nicolas",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F13"
+      ]
+    },
+    {
+      "login": "theo.faure",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Théo",
+      "nom": "Faure",
+      "nom_affiche": "Théo Faure",
+      "service": "Production",
+      "fonction": "Technicien de maintenance",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F02"
+      ]
+    },
+    {
+      "login": "elodie.bertrand",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Élodie",
+      "nom": "Bertrand",
+      "nom_affiche": "Élodie Bertrand",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "kevin.rousseau",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Kevin",
+      "nom": "Rousseau",
+      "nom_affiche": "Kevin Rousseau",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "alexandre.muller",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Alexandre",
+      "nom": "Muller",
+      "nom_affiche": "Alexandre Muller",
+      "service": "Production",
+      "fonction": "Opérateur de production",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "celine.morel",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Céline",
+      "nom": "Morel",
+      "nom_affiche": "Céline Morel",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F02"
+      ]
+    },
+    {
+      "login": "emma.martinez",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Emma",
+      "nom": "Martinez",
+      "nom_affiche": "Emma Martinez",
+      "service": "Production",
+      "fonction": "Technicien de maintenance",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "romain.laurent",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Romain",
+      "nom": "Laurent",
+      "nom_affiche": "Romain Laurent",
+      "service": "Production",
+      "fonction": "Régleur",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F02"
+      ]
+    },
+    {
+      "login": "mehdi.robert",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Mehdi",
+      "nom": "Robert",
+      "nom_affiche": "Mehdi Robert",
+      "service": "Production",
+      "fonction": "Technicien de maintenance",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "karim.mercier",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Production"
+      ],
+      "prenom": "Karim",
+      "nom": "Mercier",
+      "nom_affiche": "Karim Mercier",
+      "service": "Production",
+      "fonction": "Opérateur de production",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Production"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "elodie.chevalier",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Logistique"
+      ],
+      "prenom": "Élodie",
+      "nom": "Chevalier",
+      "nom_affiche": "Élodie Chevalier",
+      "service": "Logistique",
+      "fonction": "Responsable logistique",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "antoine.moreau",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Logistique"
+      ],
+      "prenom": "Antoine",
+      "nom": "Moreau",
+      "nom_affiche": "Antoine Moreau",
+      "service": "Logistique",
+      "fonction": "Cariste",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "camille.richard",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Logistique"
+      ],
+      "prenom": "Camille",
+      "nom": "Richard",
+      "nom_affiche": "Camille Richard",
+      "service": "Logistique",
+      "fonction": "Préparateur de commandes",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "romain.roussel",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Logistique"
+      ],
+      "prenom": "Romain",
+      "nom": "Roussel",
+      "nom_affiche": "Romain Roussel",
+      "service": "Logistique",
+      "fonction": "Gestionnaire des stocks",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F13"
+      ]
+    },
+    {
+      "login": "sarah.perrin",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Logistique"
+      ],
+      "prenom": "Sarah",
+      "nom": "Perrin",
+      "nom_affiche": "Sarah Perrin",
+      "service": "Logistique",
+      "fonction": "Préparateur de commandes",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "isabelle.durand",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Logistique"
+      ],
+      "prenom": "Isabelle",
+      "nom": "Durand",
+      "nom_affiche": "Isabelle Durand",
+      "service": "Logistique",
+      "fonction": "Gestionnaire des stocks",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "manon.robin",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Logistique"
+      ],
+      "prenom": "Manon",
+      "nom": "Robin",
+      "nom_affiche": "Manon Robin",
+      "service": "Logistique",
+      "fonction": "Gestionnaire des stocks",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "audrey.clement",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Logistique"
+      ],
+      "prenom": "Audrey",
+      "nom": "Clément",
+      "nom_affiche": "Audrey Clément",
+      "service": "Logistique",
+      "fonction": "Gestionnaire des stocks",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "thomas.moreau",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Logistique"
+      ],
+      "prenom": "Thomas",
+      "nom": "Moreau",
+      "nom_affiche": "Thomas Moreau",
+      "service": "Logistique",
+      "fonction": "Préparateur de commandes",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "lucas.clement",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Informatique"
+      ],
+      "prenom": "Lucas",
+      "nom": "Clément",
+      "nom_affiche": "Lucas Clément",
+      "service": "Informatique",
+      "fonction": "Responsable informatique",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Informatique",
+        "GG_Support_IT"
+      ],
+      "groupes_privilegies": [
+        "ADMINS_DU_DOMAINE"
+      ],
+      "faiblesses": [
+        "F01",
+        "F02"
+      ]
+    },
+    {
+      "login": "laurent.henry",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Informatique"
+      ],
+      "prenom": "Laurent",
+      "nom": "Henry",
+      "nom_affiche": "Laurent Henry",
+      "service": "Informatique",
+      "fonction": "Technicien support",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Informatique",
+        "GG_Support_IT"
+      ],
+      "groupes_privilegies": [
+        "ADMINS_DU_DOMAINE"
+      ],
+      "faiblesses": [
+        "F01",
+        "F13"
+      ]
+    },
+    {
+      "login": "laura.guerin",
+      "type": "salarie",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Qualite"
+      ],
+      "prenom": "Laura",
+      "nom": "Guérin",
+      "nom_affiche": "Laura Guérin",
+      "service": "Qualité",
+      "fonction": "Responsable qualité",
+      "description": "",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Qualite"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": []
+    },
+    {
+      "login": "nathalie.garnier",
+      "type": "salarie",
+      "ou": null,
+      "prenom": "Nathalie",
+      "nom": "Garnier",
+      "nom_affiche": "Nathalie Garnier",
+      "service": "Qualité",
+      "fonction": "Technicien qualité",
+      "description": "",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Qualite"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F13",
+        "F10"
+      ]
+    },
+    {
+      "login": "stephane.andre",
+      "type": "ancien_salarie",
+      "ou": [
+        "Corvelle",
+        "Departs"
+      ],
+      "prenom": "Stéphane",
+      "nom": "André",
+      "nom_affiche": "Stéphane André",
+      "service": "Logistique",
+      "fonction": "Préparateur de commandes",
+      "description": "Départ le 27/01/2024 - compte à désactiver",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F08"
+      ]
+    },
+    {
+      "login": "lucas.gauthier",
+      "type": "ancien_salarie",
+      "ou": [
+        "Corvelle",
+        "Departs"
+      ],
+      "prenom": "Lucas",
+      "nom": "Gauthier",
+      "nom_affiche": "Lucas Gauthier",
+      "service": "Qualité",
+      "fonction": "Technicien qualité",
+      "description": "Départ le 06/11/2024 - compte à désactiver",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Qualite"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F08"
+      ]
+    },
+    {
+      "login": "julie.faure",
+      "type": "ancien_salarie",
+      "ou": [
+        "Corvelle",
+        "Departs"
+      ],
+      "prenom": "Julie",
+      "nom": "Faure",
+      "nom_affiche": "Julie Faure",
+      "service": "Logistique",
+      "fonction": "Gestionnaire des stocks",
+      "description": "Départ le 22/04/2025 - compte à désactiver",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Logistique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F08"
+      ]
+    },
+    {
+      "login": "pauline.roussel",
+      "type": "ancien_salarie",
+      "ou": [
+        "Corvelle",
+        "Departs"
+      ],
+      "prenom": "Pauline",
+      "nom": "Roussel",
+      "nom_affiche": "Pauline Roussel",
+      "service": "Ressources humaines",
+      "fonction": "Chargé de recrutement",
+      "description": "Départ le 16/06/2025 - compte à désactiver",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_RH"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F08"
+      ]
+    },
+    {
+      "login": "jerome.girard",
+      "type": "ancien_salarie",
+      "ou": [
+        "Corvelle",
+        "Departs"
+      ],
+      "prenom": "Jérôme",
+      "nom": "Girard",
+      "nom_affiche": "Jérôme Girard",
+      "service": "Informatique",
+      "fonction": "Technicien support",
+      "description": "Départ le 14/04/2025 - compte à désactiver",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": false,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [
+        "GG_Informatique"
+      ],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F08"
+      ]
+    },
+    {
+      "login": "accueil",
+      "type": "partage",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Partages"
+      ],
+      "prenom": "",
+      "nom": "",
+      "nom_affiche": "accueil",
+      "service": "",
+      "fonction": "",
+      "description": "Poste d'accueil - compte partagé",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": true,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F09",
+        "F13",
+        "F02"
+      ]
+    },
+    {
+      "login": "atelier",
+      "type": "partage",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Partages"
+      ],
+      "prenom": "",
+      "nom": "",
+      "nom_affiche": "atelier",
+      "service": "",
+      "fonction": "",
+      "description": "PC de l'atelier - compte partagé par l'équipe de production",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": true,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F09",
+        "F13",
+        "F02"
+      ]
+    },
+    {
+      "login": "stagiaire",
+      "type": "partage",
+      "ou": [
+        "Corvelle",
+        "Utilisateurs",
+        "Partages"
+      ],
+      "prenom": "",
+      "nom": "",
+      "nom_affiche": "stagiaire",
+      "service": "",
+      "fonction": "",
+      "description": "Compte des stagiaires - réutilisé chaque année",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": true,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F09",
+        "F13",
+        "F02"
+      ]
+    },
+    {
+      "login": "svc_sauvegarde",
+      "type": "service",
+      "ou": [
+        "Corvelle",
+        "Comptes de service"
+      ],
+      "prenom": "",
+      "nom": "",
+      "nom_affiche": "svc_sauvegarde",
+      "service": "",
+      "fonction": "",
+      "description": "Compte du logiciel de sauvegarde",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [],
+      "groupes_privilegies": [
+        "ADMINS_DU_DOMAINE"
+      ],
+      "faiblesses": [
+        "F03",
+        "F13",
+        "F02"
+      ]
+    },
+    {
+      "login": "svc_sql",
+      "type": "service",
+      "ou": [
+        "Corvelle",
+        "Comptes de service"
+      ],
+      "prenom": "",
+      "nom": "",
+      "nom_affiche": "svc_sql",
+      "service": "",
+      "fonction": "",
+      "description": "Compte du service SQL Server de l'ERP",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [
+        "MSSQLSvc/srv-sql01.corvelle.internal:1433"
+      ],
+      "groupes": [],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F04",
+        "F13",
+        "F02"
+      ]
+    },
+    {
+      "login": "svc_intranet",
+      "type": "service",
+      "ou": [
+        "Corvelle",
+        "Comptes de service"
+      ],
+      "prenom": "",
+      "nom": "",
+      "nom_affiche": "svc_intranet",
+      "service": "",
+      "fonction": "",
+      "description": "Pool applicatif de l'intranet",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [
+        "HTTP/intranet.corvelle.internal"
+      ],
+      "groupes": [],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F04",
+        "F13",
+        "F02"
+      ]
+    },
+    {
+      "login": "svc_scan",
+      "type": "service",
+      "ou": [
+        "Corvelle",
+        "Comptes de service"
+      ],
+      "prenom": "",
+      "nom": "",
+      "nom_affiche": "svc_scan",
+      "service": "",
+      "fonction": "",
+      "description": "Copieur : numérisation vers dossier partagé - mdp : {MDP}",
+      "mdp_classe": "faible",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [],
+      "groupes_privilegies": [],
+      "faiblesses": [
+        "F07",
+        "F13",
+        "F02"
+      ]
+    },
+    {
+      "login": "presta.infogerance",
+      "type": "prestataire",
+      "ou": [
+        "Corvelle",
+        "Prestataires"
+      ],
+      "prenom": "",
+      "nom": "",
+      "nom_affiche": "presta.infogerance",
+      "service": "",
+      "fonction": "",
+      "description": "Prestataire infogérance - contrat terminé le 30/06/2025",
+      "mdp_classe": "fort",
+      "mdp_n_expire_jamais": true,
+      "mdp_non_requis": false,
+      "mdp_non_modifiable": false,
+      "sans_preauth_kerberos": false,
+      "spn": [],
+      "groupes": [],
+      "groupes_privilegies": [
+        "ADMINS_DU_DOMAINE"
+      ],
+      "faiblesses": [
+        "F12",
+        "F02"
+      ]
+    }
+  ]
+}
