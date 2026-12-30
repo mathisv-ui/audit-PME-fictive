@@ -1,6 +1,6 @@
 # Lab – Phase 1 – Architecture et installation
  
-document de conception.
+Document de conception, mis à jour après l'installation des 22 et 23 décembre 2026.
  
 ## 1. L'entreprise fictive
  
@@ -65,8 +65,8 @@ Un seul sous-réseau : c'est réaliste pour une PME de 60 personnes (absence de 
 | VM | Système | vCPU | RAM | Disque | IP |
 | --- | --- | --- | --- | --- | --- |
 | SRV-DC01 | Windows Server 2025 Standard Évaluation, Expérience de bureau (FR) | 2 | 4 Go | 60 Go | 10.10.10.10 fixe |
-| PC-001 | Windows 11 Enterprise 25H2 Évaluation (FR) | 2 | 4 Go | 80 Go | DHCP |
-| SRV-FIC01 | Debian 13, sans interface graphique | 2 | 2 Go | 20 Go + 20 Go de données | 10.10.10.20 fixe |
+| PC-001 | Windows 11 Enterprise 26H2 Évaluation (FR) | 2 | 4 Go | 80 Go | DHCP |
+| SRV-FIC01 | Debian 13, sans interface graphique | 2 | 2 Go | 40 Go | 10.10.10.20 fixe |
 | GRC-AUDIT01 | Debian 13 + Docker | 2 | 4 Go | 40 Go | 10.10.10.50 fixe |
  
  
@@ -76,7 +76,7 @@ Un seul sous-réseau : c'est réaliste pour une PME de 60 personnes (absence de 
  
 1. **Télécharger** Workstation Pro, puis les ISO : Windows Server 2025 et Windows 11 Enterprise, Debian 13 « netinst ».
 2. **Vérifier les ISO**.
-3. **Configurer le réseau VMnet8** : :
+3. **Configurer le réseau VMnet8** :
    - *Subnet IP* : `10.10.10.0`, *Subnet mask* : `255.255.255.0` ;
    - *NAT Settings* : vérifier que la passerelle est `10.10.10.2` ;
 4. **Attention** : VMware n'a qu'un réseau NAT.
