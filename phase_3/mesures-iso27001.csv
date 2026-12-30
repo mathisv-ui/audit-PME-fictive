@@ -1,0 +1,27 @@
+﻿Mesure (annexe A);Évaluation;Constat;Risques liés
+5.11;Non évaluée;Retour du matériel non simulé dans le lab.;R7
+5.16;Partiellement conforme;Comptes nettoyés. Trois comptes partagés restent.;R6, R8
+5.17;Partiellement conforme;14 caractères et LAPS. Secrets retirés des descriptions et des scripts.;R11
+5.18;Partiellement conforme;Droits réduits. Aucune revue régulière.;R7, R8
+5.19;Non évaluée;Relation avec les prestataires non simulée dans le lab.;R8
+5.20;Non évaluée;Contrats non simulés dans le lab.;R8
+5.22;Non conforme;Accès d'un prestataire resté actif après son contrat, aucune revue.;R8
+5.24;Non conforme;Aucune procédure d'incident.;R9
+5.25;Non conforme;Aucun critère pour qualifier un incident.;R9
+5.29;Non conforme;Aucun plan en cas d'arrêt.;R1
+5.30;Non conforme;Aucune procédure de remise en route.;R1, R2
+5.34;Partiellement conforme;Dossier RH réservé. Accès non tracés.;R5
+6.3;Non évaluée;Sensibilisation non simulée dans le lab.;R11
+6.5;Partiellement conforme;Comptes des anciens salariés désactivés. Pas de procédure de départ.;R7
+8.1;Partiellement conforme;Verrouillage à 15 minutes. Disque non chiffré.;R4
+8.2;Partiellement conforme;3 administrateurs du domaine, comptes dédiés. Pas de double authentification.;R10
+8.3;Partiellement conforme;Partages limités par service. Comptes partagés à restreindre.;R5, R6
+8.5;Partiellement conforme;Mots de passe renforcés, pas de double authentification.;R10, R11
+8.7;Partiellement conforme;Defender actif sur PC-001. SRV-FIC01 non évalué.;R1
+8.13;Non conforme;Aucune sauvegarde.;R1, R2
+8.15;Partiellement conforme;17 catégories sur SRV-DC01. Pas d'auditd sur SRV-FIC01.;R5, R9
+8.16;Non conforme;Aucune surveillance ni alerte.;R9
+8.17;Non évaluée;Synchronisation des horloges non auditée.;R9
+8.20;Partiellement conforme;Pare-feu actifs sur les trois machines.;R3
+8.22;Non conforme;Réseau unique, aucune séparation.;R3
+8.24;Partiellement conforme;Signature SMB obligatoire. Disque de PC-001 non chiffré.;R4
