@@ -1,0 +1,29 @@
+﻿N°;Gravité;Constat;Preuve;État;Lot;Correction ou raison
+C01;Critique;Une salariée est administratrice du domaine avec un compte qui n'exige pas de mot de passe;Get-ADUser, PingCastle;Corrigé;1;Droits retirés, mot de passe exigé
+C02;Critique;Un ancien prestataire est encore administrateur du domaine;Get-ADGroupMember, description du compte;Corrigé;1;Compte désactivé, droits retirés
+C03;Critique;Mot de passe de svc_scan lisible par tous;Description du compte, script de connexion;Corrigé;1;Retiré du script et de l'annuaire, puis changé
+C04;Élevée;Comptes du quotidien et compte de sauvegarde administrateurs du domaine;Get-ADGroupMember;Corrigé;1 et 2;Droits retirés, deux comptes d'administration dédiés
+C05;Élevée;Dossier RH lisible par tout le domaine;testparm, test depuis PC-001;Corrigé;3;Réservé au service RH
+C06;Élevée;Partage Commun accessible sans mot de passe;smbclient -N;Corrigé;3;Compte du domaine obligatoire
+C07;Élevée;Droits 777 sur les cinq dossiers partagés;stat;Corrigé;3;Droits limités aux groupes concernés
+C08;Élevée;Mots de passe de 7 caractères, aucun verrouillage;Get-ADDefaultDomainPasswordPolicy;Corrigé;3;14 caractères, verrouillage après 10 essais
+C09;Élevée;LAPS absent;Schéma AD, registre de PC-001;Corrigé;3;LAPS actif sur PC-001, renouvellement tous les 30 jours
+C10;Élevée;Comptes svc_sql et svc_intranet exposés au Kerberoasting;Attribut SPN;Corrigé;4;Mots de passe aléatoires de 30 caractères, chiffrement AES
+C11;Élevée;Un compte sans pré-authentification Kerberos, avec son mot de passe dans la description;Get-ADUser;Corrigé;4;Pré-authentification rétablie, mot de passe retiré et à changer
+C12;Élevée;Équipe support membre de « Opérateurs de compte »;Get-ADGroupMember;Corrigé;2;Droit limité à la réinitialisation des mots de passe
+C13;Élevée;Pare-feu Windows coupé par GPO sur le profil domaine;Get-NetFirewallProfile;Corrigé;3;Actif sur tous les profils
+C14;Moyenne;Cinq anciens salariés avec un compte actif;Descriptions des comptes;Corrigé;4;Comptes désactivés et retirés de leurs groupes
+C15;Moyenne;Comptes partagés : accueil, atelier, stagiaire;Descriptions des comptes;Non corrigé;;Choix d'organisation, à décider par la direction
+C16;Moyenne;18 comptes actifs dont le mot de passe n'expire jamais;Get-ADUser;En partie;4;Reste 4 comptes : l'administrateur et trois comptes de service
+C17;Moyenne;Un compte de salarié n'exige pas de mot de passe;Get-ADUser;Corrigé;4;Mot de passe exigé
+C18;Moyenne;Tout utilisateur peut joindre 10 machines au domaine;ms-DS-MachineAccountQuota;Corrigé;4;Réservé aux administrateurs
+C19;Moyenne;GPO de verrouillage de session liée à une unité vide;Lien GPO, registre de PC-001;Corrigé;3;PC-001 déplacé, verrouillage après 15 minutes
+C20;Moyenne;Disque de PC-001 non chiffré;Get-BitLockerVolume;Non corrigé;;Prévu au plan d'action (risque R4)
+C21;Moyenne;Signature SMB non exigée sur SRV-FIC01;testparm : server signing = if_required;Corrigé;3;Signature obligatoire
+C22;Moyenne;Réseau plat et contrôleur de domaine unique;Architecture, PingCastle;Non corrigé;;Dépense à décider par la direction (risques R2 et R3)
+C23;Moyenne;Journalisation insuffisante sur SRV-DC01;PingCastle;Corrigé;4;17 catégories d'événements journalisées
+C24;Moyenne;Corbeille Active Directory désactivée et aucune sauvegarde;Get-ADOptionalFeature, Get-WindowsFeature;En partie;4;Corbeille activée, sauvegarde prévue au plan d'action (risque R1)
+C25;Moyenne;Spouleur d'impression actif sur SRV-DC01;Get-Service;Corrigé;4;Service arrêté et désactivé
+C26;Moyenne;SRV-FIC01 sans pare-feu, sans mises à jour automatiques ni auditd;nft, dpkg;En partie;4;Pare-feu et mises à jour en place, pas d'auditd
+C27;Faible;Deux machines et trois comptes dans les conteneurs par défaut;Get-ADComputer, Get-ADUser;Corrigé;3 et 4;Rangés dans leur unité d'organisation
+C28;Faible;Aucun compte dédié aux mises à jour DNS du DHCP;Get-DhcpServerDnsCredential;Non corrigé;;Gravité faible
